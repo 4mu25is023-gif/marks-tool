@@ -1,1 +1,5 @@
 "ADD STUDENT"
+Name:abcd
+USN:4mu25is023
+Phone no:29292929
+
